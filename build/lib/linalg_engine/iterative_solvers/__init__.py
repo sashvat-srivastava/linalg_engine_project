@@ -1,0 +1,2 @@
+from .GaussSeidelMethod import gauss_seidel
+from .JacobiIterativeMethod import jacobi_iteration
